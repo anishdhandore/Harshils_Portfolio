@@ -46,12 +46,13 @@ export const ROLES = [
   {
     start: '2024-09',
     end: '2026-12',
+    graduated: true,
     role: 'B.S. Aerospace Engineering',
     company: 'UC San Diego',
     code: 'UCSD',
     board: { destination: 'B.S. AEROSPACE ENG.', via: 'UC SAN DIEGO' },
     location: 'La Jolla, CA',
-    summary: 'Aircraft design, computational analysis and hardware integration, graduating December 2026.',
+    summary: 'Graduated in December 2026 with a focus on aircraft design, computational analysis and hardware integration.',
     highlights: [
       'Coursework: aerodynamics, advanced fluid mechanics, propulsion, linear controls, computational methods, flight simulation techniques, aerospace structures and senior aerospace design.',
       'Senior design: Jäger-QRF hybrid VTOL (MAE 155A) and Nimbus V4 flying-wing cargo aircraft (MAE 155B).',

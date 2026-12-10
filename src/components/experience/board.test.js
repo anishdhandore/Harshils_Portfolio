@@ -12,6 +12,10 @@ describe('statusOf', () => {
     expect(statusOf({ start: '2024-09', end: '2026-11' }, NOW)).toBe('IN FLIGHT');
   });
 
+  test('a completed degree shows as graduated during its graduation month', () => {
+    expect(statusOf({ end: '2026-12', graduated: true }, new Date(2026, 11, 9))).toBe('GRADUATED');
+  });
+
   test('a finished role has landed', () => {
     expect(statusOf({ start: '2026-06', end: '2026-08' }, NOW)).toBe('LANDED');
   });

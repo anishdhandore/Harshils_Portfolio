@@ -10,14 +10,16 @@ const toYearMonth = (date) => `${date.getFullYear()}-${String(date.getMonth() + 
 
 /**
  * Board status for a role:
+ * - completed degree → GRADUATED
  * - current role (no end date) → ON DUTY
  * - end date still ahead (e.g. a degree in progress) → IN FLIGHT
  * - finished → LANDED
- * @param {{start: string, end: string|null}} role
+ * @param {{start: string, end: string|null, graduated?: boolean}} role
  * @param {Date} now
- * @returns {'ON DUTY' | 'IN FLIGHT' | 'LANDED'}
+ * @returns {'ON DUTY' | 'IN FLIGHT' | 'LANDED' | 'GRADUATED'}
  */
-export const statusOf = ({ end }, now) => {
+export const statusOf = ({ end, graduated }, now) => {
+  if (graduated) return 'GRADUATED';
   if (end === null) return 'ON DUTY';
   return monthIndex(end, toYearMonth(now)) >= 0 ? 'IN FLIGHT' : 'LANDED';
 };

@@ -7,7 +7,7 @@ export const TIME_ZONE = 'America/Los_Angeles';
 // TODO(harshil): confirm the availability line
 export const AVAILABILITY = 'Open to aerospace engineering roles';
 
-export const KICKER = 'Aerospace Engineer · UC San Diego';
+export const KICKER = 'Aerospace Engineer · UC San Diego Alum';
 export const GREETING = { lead: 'I’m', name: FULL_NAME };
 export const HEADLINE = 'Designing aircraft from the first sizing plot to the last flight test.';
 export const LEDE =
@@ -21,7 +21,7 @@ export const SOCIALS = [
 // Readout along the top of the hero, like an instrument data strip
 export const TELEMETRY = [
   { label: 'Base', value: 'San Diego, CA' },
-  { label: 'Grad', value: 'Dec 2026' },
+  { label: 'Graduated', value: 'Dec 2026' },
 ];
 
 // Hero portrait (illustrated, background removed)

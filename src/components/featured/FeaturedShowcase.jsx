@@ -103,7 +103,8 @@ const Section = styled.section`
 const Sticky = styled.div`
   position: sticky;
   top: 0;
-  height: 100svh;
+  min-height: 100svh;
+  display: grid;
   /* tablet sits in the right two thirds; copy owns the left third */
   --tablet-width: min(46vw, 760px);
   --stage-left: 30%;
@@ -116,21 +117,21 @@ const Sticky = styled.div`
 `;
 
 const Copy = styled.div`
-  position: absolute;
+  position: relative;
   z-index: 1;
-  top: calc(var(--nav-offset) + var(--nav-height) + clamp(1.5rem, 4vh, 3rem));
-  bottom: clamp(1.5rem, 5vh, 3.5rem);
+  padding-top: calc(var(--nav-offset) + var(--nav-height) + clamp(1.5rem, 4vh, 3rem));
+  padding-bottom: clamp(1.5rem, 5vh, 3.5rem);
   /* line up with the hero's content column (and stay clear of the scroll trail) */
-  left: max(var(--space-gutter), (100vw - var(--content-max)) / 2);
+  margin-left: max(var(--space-gutter), (100vw - var(--content-max)) / 2);
   width: min(30%, 24rem);
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
 
   @media ${MOBILE_QUERY} {
-    right: var(--space-gutter);
-    left: var(--space-gutter);
-    bottom: auto;
+    align-self: start;
+    margin-inline: var(--space-gutter);
+    padding-bottom: 0;
     width: auto;
     gap: 0.75rem;
   }

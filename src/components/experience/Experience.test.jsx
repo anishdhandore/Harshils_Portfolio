@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event';
 import Experience from './Experience';
 import { ROLES } from './experienceData';
 
-const NOW = new Date(2026, 10, 18); // Nov 2026
+const NOW = new Date(2026, 11, 18); // Dec 2026
 const newest = ROLES[ROLES.length - 1];
 const oldest = ROLES[0];
 
@@ -27,7 +27,7 @@ describe('Experience departure board', () => {
   test('announces each flight’s status from its dates', () => {
     render(<Experience now={NOW} />);
 
-    expect(screen.getByRole('button', { name: new RegExp(`^${newest.role}.*on duty$`) })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: new RegExp(`^${newest.role}.*Dec 2026.*landed$`) })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: new RegExp(`^${oldest.role}.*landed$`) })).toBeInTheDocument();
   });
 

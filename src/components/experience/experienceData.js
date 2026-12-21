@@ -101,10 +101,10 @@ export const ROLES = [
     start: '2026-09',
     end: '2026-12',
     completed: true,
-    role: 'Project Engineer',
+    role: 'Project Engineering Intern',
     company: 'Big Sky Electric',
     code: 'BSKY',
-    board: { destination: 'PROJECT ENGINEER', via: 'BIG SKY ELECTRIC' },
+    board: { destination: 'PROJECT ENG. INTERN', via: 'BIG SKY ELECTRIC' },
     location: 'San Marcos, CA',
     summary: 'Planned and coordinated onsite engineering for water and wastewater infrastructure projects.',
     highlights: [
